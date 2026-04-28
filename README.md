@@ -1,13 +1,23 @@
 # Sabina Ashurova
 
-2nd year student of PDP University.
+As a Data Analytics student at PDP University, I’m learning to translate complex information into clear, practical insights. I enjoy exploring datasets, finding hidden stories, and turning them into visual and strategic meaning.
 
 ## Profession
 
 Data Analytics
 
-## Skills
+## Hard Skills
+- Python (Pandas, NumPy)
+- SQL
+- Excel (Dashboards & Pivot Tables)
+- Power BI
+- Data Visualization
+- Statistics
+- Problem Solving
 
-- MySQL
-- PostgreSQL
-- etc.
+## Soft Skills
+- Critical Thinking
+- Curiosity
+- Communication
+- Adaptability
+- Growth Mindset
